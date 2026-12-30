@@ -1,0 +1,43 @@
+# Unity caches and local editor state
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Bb]urstDebugInformation_DoNotShip/
+/.utmp/
+
+# Player builds and packaged downloads
+/[Bb]uild/
+/[Bb]uilds/
+/*.zip
+/*.exe
+/*_Data/
+/*_BackUpThisFolder_ButDontShipItWithYourGame/
+/*.apk
+/*.aab
+/*.app/
+
+# Generated IDE files
+/.vs/
+/.vscode/
+/.idea/
+/*.csproj
+/*.sln
+/*.slnx
+/*.suo
+/*.user
+/*.userprefs
+/*.pidb
+/*.booproj
+/*.unityproj
+/*.opendb
+/*.VC.db
+
+# Local system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+sysinfo.txt

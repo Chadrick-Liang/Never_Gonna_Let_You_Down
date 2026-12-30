@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b6e81f0819bc3944868a1de670af6f5, type: 3}
+  m_Name: Champagne Item
+  m_EditorClassIdentifier: Assembly-CSharp::FallingItemDefinition
+  kind: 2
+  amount: 50
+  fallSpeed: 3.8
+  placeholderColor: {r: 1, g: 1, b: 1, a: 1}
+  collectedEvent: {fileID: 11400000, guid: c2089f487268ce64eb976ac7a46c9be5, type: 2}
+  collectSoundRequested: {fileID: 11400000, guid: 8827b3912986af54888426a1cb3afa54, type: 2}
+  impactSoundRequested: {fileID: 11400000, guid: 7988d5866903bf641bd16fdcdd28ef73, type: 2}
+  shatterController: {fileID: 9100000, guid: 61ef5e6f9dee01e41b838e7b98b50aca, type: 2}
+  shatterDuration: 1

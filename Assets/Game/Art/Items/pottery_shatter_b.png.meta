@@ -1,0 +1,279 @@
+fileFormatVersion: 2
+guid: 5cd65d53a2897704fa4bbaf0480ebdfa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8430461864751743471
+    second: pottery_shatter_b_0
+  - first:
+      213: 2803482751825197483
+    second: pottery_shatter_b_1
+  - first:
+      213: -2757272369965948084
+    second: pottery_shatter_b_2
+  - first:
+      213: 1550923321143039106
+    second: pottery_shatter_b_3
+  - first:
+      213: 8503146646310878679
+    second: pottery_shatter_b_4
+  - first:
+      213: 1301677537852704150
+    second: pottery_shatter_b_5
+  - first:
+      213: -3724496516410464784
+    second: pottery_shatter_b_6
+  - first:
+      213: 633623420899450327
+    second: pottery_shatter_b_7
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PotteryShatter_00
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 37
+        width: 97
+        height: 103
+      alignment: 9
+      pivot: {x: 0.5, y: 0.03883495}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fb6a048f40c97648a91ca712bc9d036
+      internalID: -1719506003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PotteryShatter_01
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 37
+        width: 80
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.039215688}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b160ea92c497a194bafd3b3816403ef3
+      internalID: 1084365005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PotteryShatter_02
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 34
+        width: 87
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5, y: 0.042105265}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39148e3aa38e5154cbf55d9cf71d145f
+      internalID: 1036956846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PotteryShatter_03
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 28
+        width: 97
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5, y: 0.04761905}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b7b3a0073852a24fa3ef08a38da9564
+      internalID: 389105725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PotteryShatter_04
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 22
+        width: 109
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5, y: 0.057971016}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da436b644f7937944aefd409370e0ffa
+      internalID: 1375079274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PotteryShatter_05
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 13
+        width: 122
+        height: 56
+      alignment: 9
+      pivot: {x: 0.5, y: 0.071428575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15c9aa0180a34e04a92bcca55aef7a84
+      internalID: -600183510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 10ae5936c7cb6924783f33335cb2019a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PotteryShatter_00: -1719506003
+      PotteryShatter_01: 1084365005
+      PotteryShatter_02: 1036956846
+      PotteryShatter_03: 389105725
+      PotteryShatter_04: 1375079274
+      PotteryShatter_05: -600183510
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

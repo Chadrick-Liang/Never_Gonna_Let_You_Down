@@ -1,0 +1,406 @@
+fileFormatVersion: 2
+guid: 283ed9bd1010f724e924e9dd3c741795
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7839350629427793549
+    second: drunk_bubbles_0
+  - first:
+      213: -6806165837734026995
+    second: drunk_bubbles_1
+  - first:
+      213: -2196040401060766333
+    second: drunk_bubbles_2
+  - first:
+      213: 2996221225894426467
+    second: drunk_bubbles_3
+  - first:
+      213: 1500902831315278540
+    second: drunk_bubbles_4
+  - first:
+      213: 1237492354768176083
+    second: drunk_bubbles_5
+  - first:
+      213: -4123503296186856541
+    second: drunk_bubbles_6
+  - first:
+      213: 8638226755729406987
+    second: drunk_bubbles_7
+  - first:
+      213: 7160465127420841539
+    second: drunk_bubbles_8
+  - first:
+      213: 2218304316751938425
+    second: drunk_bubbles_9
+  - first:
+      213: 2401331619458441289
+    second: drunk_bubbles_10
+  - first:
+      213: 2691481513480280898
+    second: drunk_bubbles_11
+  - first:
+      213: 3442220320031222186
+    second: drunk_bubbles_12
+  - first:
+      213: -3525093746437013093
+    second: drunk_bubbles_13
+  - first:
+      213: 4099601048387299725
+    second: drunk_bubbles_14
+  - first:
+      213: 6345466223552289399
+    second: drunk_bubbles_15
+  - first:
+      213: -5942715686398601185
+    second: drunk_bubbles_16
+  - first:
+      213: 4164719478656157769
+    second: drunk_bubbles_17
+  - first:
+      213: -6690565775600007151
+    second: drunk_bubbles_18
+  - first:
+      213: 1628845424979568480
+    second: drunk_bubbles_19
+  - first:
+      213: -350775230139008342
+    second: drunk_bubbles_20
+  - first:
+      213: -5740017059965113840
+    second: drunk_bubbles_21
+  - first:
+      213: -1587517614693725395
+    second: drunk_bubbles_22
+  - first:
+      213: 7345038787996594965
+    second: drunk_bubbles_23
+  - first:
+      213: -9221824751725943750
+    second: drunk_bubbles_24
+  - first:
+      213: -2591835140141309496
+    second: drunk_bubbles_25
+  - first:
+      213: 5533786466760794701
+    second: drunk_bubbles_26
+  - first:
+      213: -6516443459477813147
+    second: drunk_bubbles_27
+  - first:
+      213: 2930022599091170168
+    second: drunk_bubbles_28
+  - first:
+      213: -4833532112108387101
+    second: drunk_bubbles_29
+  - first:
+      213: 303659572672613045
+    second: drunk_bubbles_30
+  - first:
+      213: -4816074305335341089
+    second: drunk_bubbles_31
+  - first:
+      213: 7609835435242343799
+    second: drunk_bubbles_32
+  - first:
+      213: -2746292765723991206
+    second: drunk_bubbles_33
+  - first:
+      213: 826544269851814125
+    second: drunk_bubbles_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DrunkBubbles_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 120
+        height: 170
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371b83f1328053390800000000000000
+      internalID: -7839350629427793549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrunkBubbles_01
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 0
+        width: 120
+        height: 170
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01e67f2b34ab81a0800000000000000
+      internalID: -6806165837734026995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrunkBubbles_02
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 120
+        height: 170
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ddd5ee3e81681e0800000000000000
+      internalID: -2196040401060766333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrunkBubbles_03
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 0
+        width: 120
+        height: 170
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3673ced8457b49920800000000000000
+      internalID: 2996221225894426467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrunkBubbles_04
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 0
+        width: 120
+        height: 170
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccadce64c2744d410800000000000000
+      internalID: 1500902831315278540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrunkBubbles_05
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 120
+        height: 170
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3083a7db47c2110800000000000000
+      internalID: 1237492354768176083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrunkBubbles_06
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 0
+        width: 120
+        height: 170
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab41a0799f56c6c0800000000000000
+      internalID: -4123503296186856541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DrunkBubbles_07
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 0
+        width: 120
+        height: 170
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0cb680977521e770800000000000000
+      internalID: 8638226755729406987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bb8537022146c0541978c8b1054240fb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DrunkBubbles_00: -7839350629427793549
+      DrunkBubbles_01: -6806165837734026995
+      DrunkBubbles_02: -2196040401060766333
+      DrunkBubbles_03: 2996221225894426467
+      DrunkBubbles_04: 1500902831315278540
+      DrunkBubbles_05: 1237492354768176083
+      DrunkBubbles_06: -4123503296186856541
+      DrunkBubbles_07: 8638226755729406987
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

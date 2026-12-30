@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd04e308d40148e4bbc95eba98369b15, type: 3}
+  m_Name: GameBalance
+  m_EditorClassIdentifier: Assembly-CSharp::GameBalanceConfig
+  roundDuration: 60
+  startingHearts: 3
+  targetScore: 300
+  moveSpeed: 9
+  minimumX: -7.5
+  maximumX: 7.5
+  centerBounceZone: 0.3
+  upwardBounceSpeed: 11
+  sidewaysBounceSpeed: 5
+  spawnInterval: 1.15
+  positiveItemChance: 0.65
+  champagneItemChance: 0.12
+  spawnMinimumX: -8
+  spawnMaximumX: 8
+  spawnHeight: 6.5
+  champagneSlowDuration: 6
+  champagneMoveSpeedMultiplier: 0.4
+  champagneTint: {r: 0.96860164, g: 0.25098038, b: 1, a: 1}
+  damageFlashDuration: 0.18
+  damageFlashColor: {r: 1, g: 0, b: 0, a: 1}
