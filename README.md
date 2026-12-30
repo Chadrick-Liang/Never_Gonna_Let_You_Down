@@ -10,6 +10,8 @@ You have 60 seconds, three hearts and one trampoline. Keep your employer airborn
 
 ![A bodyguard races across the pavement to bounce his employer back into the air as valuables fall from the penthouse](docs/media/gameplay.gif)
 
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Chadrick-Liang/Never_Gonna_Let_You_Down/releases/latest/download/NeverGonnaLetYouDown_Windows.zip)
+
 ## How to play
 
 Move with **A / D** or **<- / ->**. 
